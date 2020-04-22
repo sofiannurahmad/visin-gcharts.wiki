@@ -29,8 +29,8 @@ Untuk setiap data yang diambil berdasarkan kategori yang ditentukan maka perlu d
 ![](https://github.com/sofiannurahmad/visin-gcharts/blob/master/6.PNG)
 
 ### Views
-***
 Update Views untuk menampilkan output yang telah di setting dalam Controller
+***
 ![](https://github.com/sofiannurahmad/visin-gcharts/blob/master/7.PNG)
 ***
 ![](https://github.com/sofiannurahmad/visin-gcharts/blob/master/8.PNG)
