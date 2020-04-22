@@ -25,7 +25,6 @@ setelah data yang berada dalam JSON terpanggil maka selanjutnya yaitu memvisuali
 ### Controller
 Untuk setiap data yang diambil berdasarkan kategori yang ditentukan maka perlu dibuat fungsi dalam Controller nya
 ![](https://github.com/sofiannurahmad/visin-gcharts/blob/master/5.PNG)
-***
 ![](https://github.com/sofiannurahmad/visin-gcharts/blob/master/6.PNG)
 
 ### Views
