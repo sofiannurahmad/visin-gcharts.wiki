@@ -23,7 +23,6 @@ Membuat folder Assets dalam CI kemudian meletakan file JSON kedalam assets.
 **4. Menampilkan Hasil dari visualisasi**
 setelah data yang berada dalam JSON terpanggil maka selanjutnya yaitu memvisualisasikannya menjadi dalam bentuk grafik dengan cara mengupdate file Controller dan Views nya.
 ### Controller
-***
 Untuk setiap data yang diambil berdasarkan kategori yang ditentukan maka perlu dibuat fungsi dalam Controller nya
 ![](https://github.com/sofiannurahmad/visin-gcharts/blob/master/5.PNG)
 ***
