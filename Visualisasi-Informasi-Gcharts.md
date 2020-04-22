@@ -1,1 +1,0 @@
-Dalam bla bla bla
