@@ -12,9 +12,13 @@ Mengatur bagian **Config, Autoload, dan Routes nya**. selanjutnya adalah membuat
 
 **2. Uikit Framework**
 Membuat folder dengan nama **vendor** dalam CI yang kemudian memasukan file Uikit nya didalam nya. File Uikir berisi file **CSS dan JS** dimana untuk seting layout page nya.
+![](https://github.com/sofiannurahmad/visin-gcharts/blob/master/2.PNG)
+![](https://github.com/sofiannurahmad/visin-gcharts/blob/master/3.PNG)
 
 **3. JSON file**
 Membuat folder Assets dalam CI kemudian meletakan file JSON kedalam assets.
+![](https://github.com/sofiannurahmad/visin-gcharts/blob/master/4.PNG)
 
-
+**4. Menampilkan Hasil dari visualisasi**
+setelah data yang berada dalam JSON terpanggil maka selanjutnya yaitu memvisualisasikannya menjadi dalam bentuk grafik dengan cara mengupdate file Controller dan Views nya.
 
